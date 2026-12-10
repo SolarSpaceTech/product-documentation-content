@@ -18,3 +18,5 @@
 # System files
 .DS_Store
 Thumbs.db
+
+/DOCS_UI_AUDIT.md
